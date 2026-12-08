@@ -933,7 +933,7 @@
    "color": "var(--violet)",
    "fg": "var(--paper-100)",
    "mono": "assets/monogram-white.webp",
-   "year": "2022 a hoje",
+   "year": "2022-2026",
    "bgImage": "assets/cases/kaya-doc/v2-log-01_home_topo_e_menu_lateral.webp",
    "bgSquare": "assets/cases/kaya-doc/capa-mockup.webp",
    "title": {
@@ -1118,13 +1118,13 @@
     "tag": "Produto digital",
     "title": "Plataforma SaaS",
     "cta": "Ver o case",
-    "blurb": "Plataforma SaaS de cannabis medicinal para prescritores. Lidero o design de produto: UI, UX research, design system e IA no fluxo de trabalho."
+    "blurb": "Plataforma SaaS de cannabis medicinal para prescritores. Liderei o design de produto: UI, UX research, design system e IA no fluxo de trabalho."
    },
    "en": {
     "tag": "Digital product",
     "title": "SaaS platform",
     "cta": "See the case",
-    "blurb": "Medical-cannabis SaaS for prescribers. I lead product design: UI, UX research, design system and AI in the workflow."
+    "blurb": "Medical-cannabis SaaS for prescribers. I led product design: UI, UX research, design system and AI in the workflow."
    }
   },
   {
@@ -4416,7 +4416,7 @@
    "role": "Lead Designer · UI, UX research e design system",
    "title": "Kaya Doc",
    "slogan": "Prescrever com base em evidência",
-   "lede": "Plataforma de cannabis medicinal para prescritores. Catálogo, comparador de produtos, biblioteca de estudos científicos e co-piloto de prescrição, num setor onde a informação é dispersa e a regulação é rígida. Lidero o design de produto desde 2022.",
+   "lede": "Plataforma de cannabis medicinal para prescritores. Catálogo, comparador de produtos, biblioteca de estudos científicos e co-piloto de prescrição, num setor onde a informação é dispersa e a regulação é rígida. Liderei o design de produto de 2022 a 2026.",
    "ficha": [
     {
      "k": "Cliente",
@@ -4428,7 +4428,7 @@
     },
     {
      "k": "Período",
-     "v": "Maio de 2022 a hoje"
+     "v": "Maio de 2022 a dezembro de 2026"
     },
     {
      "k": "Entregáveis",
@@ -4478,10 +4478,10 @@
     }
    ],
    "papelKicker": "Meu papel",
-   "papelTitle": "O que eu lidero.",
+   "papelTitle": "O que eu liderei.",
    "papelParas": [
-    "Conduzo o design de produto do Kaya Doc ponta a ponta: interface, experiência, pesquisa com usuário, construção e manutenção do design system, prototipagem avançada em Figma e integração de ferramentas de IA no próprio fluxo de trabalho da equipe.",
-    "Trabalho direto com stakeholders, tecnologia e engenharia, que é onde um design system deixa de ser uma biblioteca bonita e passa a ser infraestrutura."
+    "Conduzi o design de produto do Kaya Doc ponta a ponta: interface, experiência, pesquisa com usuário, construção e manutenção do design system, prototipagem avançada em Figma e integração de ferramentas de IA no próprio fluxo de trabalho da equipe.",
+    "Trabalhei direto com stakeholders, tecnologia e engenharia, que é onde um design system deixa de ser uma biblioteca bonita e passa a ser infraestrutura."
    ],
    "nota": "O Kaya Doc é propriedade da Kaya Mind. As telas mostradas são do produto em uso, com dados de exemplo e conteúdo desfocado.",
    "cta": "Quer um sistema assim no seu produto?",
@@ -4529,7 +4529,7 @@
    "role": "Lead Designer · UI, UX research and design system",
    "title": "Kaya Doc",
    "slogan": "Prescribing from evidence",
-   "lede": "Medical-cannabis platform for prescribers. Catalogue, product comparator, library of scientific studies and a prescription co-pilot, in a field where information is scattered and regulation is strict. I have led product design since 2022.",
+   "lede": "Medical-cannabis platform for prescribers. Catalogue, product comparator, library of scientific studies and a prescription co-pilot, in a field where information is scattered and regulation is strict. I led product design from 2022 to 2026.",
    "ficha": [
     {
      "k": "Client",
@@ -4541,7 +4541,7 @@
     },
     {
      "k": "Period",
-     "v": "May 2022 to present"
+     "v": "May 2022 to December 2026"
     },
     {
      "k": "Deliverables",
@@ -4591,10 +4591,10 @@
     }
    ],
    "papelKicker": "My role",
-   "papelTitle": "What I lead.",
+   "papelTitle": "What I led.",
    "papelParas": [
-    "I drive product design for Kaya Doc end to end: interface, experience, user research, building and maintaining the design system, advanced Figma prototyping, and bringing AI tools into the team workflow itself.",
-    "I work directly with stakeholders, technology and engineering, which is where a design system stops being a pretty library and becomes infrastructure."
+    "I drove product design for Kaya Doc end to end: interface, experience, user research, building and maintaining the design system, advanced Figma prototyping, and bringing AI tools into the team workflow itself.",
+    "I worked directly with stakeholders, technology and engineering, which is where a design system stops being a pretty library and becomes infrastructure."
    ],
    "nota": "Kaya Doc is owned by Kaya Mind. The screens shown come from the live product, with sample data and blurred content.",
    "cta": "Want a system like this in your product?",
