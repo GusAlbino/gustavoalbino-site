@@ -15,8 +15,8 @@ const NAV = {
   en: { cases: 'Cases', projetos: 'Projects', servicos: 'Services', cv: 'CV / About me', contato: 'Contact' },
 };
 const FOOT = {
-  pt: { marca: 'Senior Designer e Lead Designer do Kaya Doc. Marca, produto e editorial, de Betim para quem trabalha remoto.', cases: 'Cases', proj: 'Projetos', site: 'Site', fale: 'Vamos conversar', resp: 'Resposta em até 2 dias úteis', topo: 'Voltar ao topo ↑', inicio: 'Início' },
-  en: { marca: 'Senior Designer and Lead Designer of Kaya Doc. Brand, product and editorial, from Betim to remote teams.', cases: 'Cases', proj: 'Projects', site: 'Site', fale: "Let's talk", resp: 'Reply within 2 business days', topo: 'Back to top ↑', inicio: 'Home' },
+  pt: { marca: 'Senior Designer e Lead Designer. Marca, produto e editorial, de Betim para quem trabalha remoto.', cases: 'Cases', proj: 'Projetos', site: 'Site', fale: 'Vamos conversar', resp: 'Resposta em até 2 dias úteis', topo: 'Voltar ao topo ↑', inicio: 'Início' },
+  en: { marca: 'Senior Designer and Lead Designer. Brand, product and editorial, from Betim to remote teams.', cases: 'Cases', proj: 'Projects', site: 'Site', fale: "Let's talk", resp: 'Reply within 2 business days', topo: 'Back to top ↑', inicio: 'Home' },
 };
 // rota de cada página: caminho sem barra inicial. A home PT é "" e a EN é "en".
 const ROTA = {
@@ -37,7 +37,7 @@ function cabecalho(lang) {
   const par = (l) => SITE + '/' + caminho(l, ctx.chave, ctx.caseId);
   if (!c) { // página nova, sem entrada no manifesto antigo (ex.: CV)
     const T = D.DICT[lang].cv, X = ctx.meta;
-    c = { title: X ? `${X.title} · Gustavo Albino` : `${T.title} · Gustavo Albino`, lang: lang === 'en' ? 'en' : 'pt-BR', desc: X ? X.desc : lang === 'en' ? 'Résumé of Gustavo Albino: Senior Designer and Lead Designer of Kaya Doc. 10+ years in design, product, brand and editorial.' : 'Currículo de Gustavo Albino: Senior Designer e Lead Designer do Kaya Doc. Mais de 10 anos de design, produto, marca e editorial.',
+    c = { title: X ? `${X.title} · Gustavo Albino` : `${T.title} · Gustavo Albino`, lang: lang === 'en' ? 'en' : 'pt-BR', desc: X ? X.desc : lang === 'en' ? 'Résumé of Gustavo Albino: Lead Designer and Senior Designer. 10+ years in design, product, brand and editorial.' : 'Currículo de Gustavo Albino: Lead Designer e Senior Designer. Mais de 10 anos de design, produto, marca e editorial.',
       canonical: par(lang), ogUrl: par(lang), ogImage: SITE + '/assets/og-card.png', ogLocale: lang === 'en' ? 'en_US' : 'pt_BR',
       alternates: [['pt-BR', par('pt')], ['en', par('en')], ['x-default', par('pt')]] };
     c.ogTitle = c.title; c.ogDesc = c.desc;
@@ -435,7 +435,7 @@ for (const lang of ['pt', 'en']) {
     .replace('Gustavo Albino, página inicial', 'Gustavo Albino, home')
     .replace('aria-label="Principal"', 'aria-label="Main"').replace('aria-label="Abrir menu"', 'aria-label="Open menu"').replace('aria-label="Idioma"', 'aria-label="Language"')
     .replace('aria-label="Últimos trabalhos"', 'aria-label="Latest work"').replace('aria-label="Apresentação"', 'aria-label="Introduction"')
-    .replace('Mais de 10 anos de design. Hoje, mais de 3.000 profissionais de saúde usam o que eu desenho.', 'Over 10 years in design. Today, more than 3,000 health professionals use what I design.')
+    .replace('Mais de 10 anos de design. Mais de 3.000 profissionais de saúde usam um produto que eu desenhei.', 'Over 10 years in design. More than 3,000 health professionals use a product I designed.')
     .replace('>Ver trabalhos<', '>View work<').replace('>Vamos conversar<', ">Let's talk<")
     .replace('aria-label="Competências"', 'aria-label="Expertise"').replace('Ver serviços →', 'View services →')
     .replace('Kaya Doc · Produto digital', 'Kaya Doc · Digital product').replace('Elos Saber · Website', 'Elos Saber · Website').replace('Anuário 2026 · Relatório', '2026 Yearbook · Report').replaceAll('/projetos/relatorios#2026', '/en/projects/reports#2026').replace('Abrir "+(x.rot||"o case")+" "', 'Open "+(x.rot==="o relatório"?"the report":"the case")+" "').replace('Abrir o relatório Anuário 2026', 'Open the 2026 Yearbook report')
